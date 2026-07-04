@@ -1,0 +1,54 @@
+p {
+        font-family: arial;
+        font-weight: bold;
+    } 
+    ul{
+        font-family: arial;
+        font-weight: 550;
+    }
+    h1{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: 1000;
+        font-size: 50px;
+        color: rgb(182, 9, 9);
+        text-align: center;
+    }
+    h5{
+        font-family: arial;
+        font-weight: 1000;
+        margin-top: 50px;
+        margin-bottom: 10px;
+    }
+      h6{
+        font-family: arial;
+        color:rgb(182, 9, 9);
+        font-weight: 600;
+        font-size: 15px;
+        margin-bottom: 2px;
+    }
+    .apply-button {
+        background-color: red;
+        background-blend-mode: lighten ;
+        color: white;
+        border: none;
+        padding-bottom: 10px;
+        padding-top: 10px;
+        padding-left: 12px;
+        padding-right: 12px;
+        border-radius : 25px;
+        cursor: pointer;
+        box-shadow: 3px 3px 3px darkred;
+        margin-top: 10px;
+        margin-left: 10px;
+        margin-right: 10px;
+        transition:all 0.15s
+    }
+    .apply-button:hover{
+        background-color: rgb(221, 0, 0);
+        box-shadow: 5px 5px 5px black;
+        opacity:0.9 
+    }
+    .apply-button:active{
+        background-color: rgb(171, 0, 0);
+        opacity:0.7        
+    }
